@@ -1,0 +1,153 @@
+{
+  "timestamp": "2025-08-30T10:42:01.743Z",
+  "totalDiscovered": 13,
+  "byType": {
+    "WORKSTATION": 1,
+    "NETWORK_DEVICE": 12
+  },
+  "assets": [
+    {
+      "name": "TWH-DESK-001",
+      "type": "WORKSTATION",
+      "status": "IN_SERVICE",
+      "location": "Local",
+      "tags": [
+        "discovered",
+        "local",
+        "win32"
+      ]
+    },
+    {
+      "name": "Network Device - 192.168.1.1",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 192.168.1.155",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 192.168.1.162",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 192.168.1.196",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 192.168.1.206",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 192.168.1.255",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 239.255.255.250",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 192.168.56.255",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 239.255.255.250",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 172.26.230.252",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 172.26.239.255",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    },
+    {
+      "name": "Network Device - 239.255.255.250",
+      "type": "NETWORK_DEVICE",
+      "status": "IN_SERVICE",
+      "location": "Network",
+      "tags": [
+        "discovered",
+        "network",
+        "arp"
+      ]
+    }
+  ]
+}
